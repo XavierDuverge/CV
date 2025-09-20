@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/lib/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/main.css">
+
+</head>
+<body>
+    <header></header>
+    <main class="container mt-4" id="container">
+       <div class="card">
+        <div class="card-header bg-dark text-light">
+            <h4 class="text-center">CV generator</h4>
+        </div>
+        <div class="card-body">
+            <h3>Informacion personal</h3>
+            <div class="mb-3">
+                 <label for="nombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Nombre" required>
+            </div>
+
+            <div class="mb-3">
+            <label for="nombre" class="form-label">Titulo de profesional</label>
+            <input type="text" class="form-control" id="Titulo" placeholder="Certificacion" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" placeholder="Email" required>
+            </div>
+            
+            <div class="mb-3">
+                <label for="telefono" class="form-label">Teléfono</label>
+                <input type="text" class="form-control" id="telefono" placeholder="Teléfono" required>
+            </div>
+
+             <div class="mb-3">
+                <label for="Nacimiento" class="form-label">Nacimiento</label>
+                <input type="date" class="form-control" id="Nacimiento" required>
+             </div>
+
+             <div class="mb-3">
+                <label for="LinkedIn" class="form-label">LinkedIn</label>
+                <input type="url" class="form-control" id="LinkedIn" required>
+             </div>
+             
+             <h3>Habilidad</h3>
+             <div class="d-flex gap-2 mb-3">
+                <input type="text" class="form-control" id="habilidad" placeholder="Escribe una habilidad" required>
+                <select title="SkillSelect" class="form-select"  id="Skill">
+                    <option value="">Select option</option>
+                    <option value="1"> 1</option>
+                    <option value="2"> 2</option>
+                    <option value="3"> 3</option>
+                    <option value="4"> 4</option>
+                </select>
+             </div>
+            <button class="btn btn-outline-primary" id="addSkill">Agregar habilidad</button>
+
+            <h3 class="mt-3">Software</h3>
+             <div class="d-flex gap-2 mb-3">
+                <input type="text" class="form-control" id="Software" placeholder="Escribe un Framework" required>
+                <select title="Select" class="form-select"  id="Framework">
+                    <option value="">Select option</option>
+                    <option value="1"> 1</option>
+                    <option value="2"> 2</option>
+                    <option value="3"> 3</option>
+                    <option value="4"> 4</option>
+                </select>
+             </div>
+            <button class="btn btn-outline-primary" id="addSoftware">Agregar Software</button>
+
+             <h3 class="mt-3">Idioma</h3>
+             <div class="d-flex gap-2 mb-3">
+                <input type="text" class="form-control" id="Idioma" placeholder="Escribe un idioma" required>
+                <select title="Select" class="form-select"  id="idioma2">
+                    <option value="">Select option</option>
+                    <option value="2"> 2</option>
+                    <option value="3"> 3</option>
+                    <option value="4"> 4</option>
+                    <option value="5"> 5</option>
+                </select>
+             </div>
+            <button class="btn btn-outline-primary" id="addIdioma">Agregar idioma</button>
+
+            <h3 class="mt-2">Resumen Oficial</h3>
+            <div class="mb-3">
+                <textarea class="form-control" id="resumen" rows="4" placeholder="Escribe un breve resumen sobre ti"></textarea>
+            </div>
+
+            <h3 class="mt-2">Experiencia Laboral</h3>
+
+            <div class="d-flex gap-2 mb-3">
+                <input type="text" id="Evento" class="form-control" placeholder="Experiencia laboral">
+                <input title="YEH" id="DATE1" type="date" class="form-control">
+                <input title="Band" id="DATE2" type="date" class="form-control">
+            </div>
+             <button class="btn btn-outline-primary" id="addIExperiencia">Agregar Experiencia</button>
+
+             
+            <h3 class="mt-2">Educacion</h3>
+
+             <div class="d-flex gap-2 mb-3">
+                <input type="text" id="educacion" class="form-control" placeholder="Institucion">
+                <input title="YEH" id="DATEEducacion" type="date" class="form-control">
+                <input title="Band" id="DATEEducacion2" type="date" class="form-control">
+            </div>
+             <button class="btn btn-outline-primary" id="addEducacion">Agregar educacion</button>
+
+             <h3 class="mt-2">Certificaciones</h3>
+
+             <div class="d-flex gap-2 mb-3">
+                <input type="text" id="Certificacion" class="form-control" placeholder="Institucion">
+                <input title="YEH" id="Certificacion1" type="date" class="form-control">
+                <input title="Band" id="Certificacion2" type="date" class="form-control">
+            </div>
+             <button class="btn btn-outline-primary" id="addCertificaion">Agrega Certificaciones</button>
+            <div class="text-center mt-4">
+                <button onclick="CreateConct()" class="btn btn-success" id="generator">Generar CV</button>
+                 <button onclick="clearInput()" class="btn btn-outline-warning" id="Clear">Clear</button>
+
+            </div>
+
+        </div>
+       </div>
+    </main>
+    <script src="./assets/js/lib/BootstrapJS/bootstrap.min.js"></script>
+    <script src="./assets/js/lib/BootstrapJS/site/index/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+.inputerror{
+    border-color: red;
+    border-width: medium;
+}
+
+.input-success{
+    border-color: #3ade11;
+    border-width: medium;
+}
